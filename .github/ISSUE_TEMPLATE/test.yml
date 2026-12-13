@@ -1,0 +1,51 @@
+name: Technical Preview 01
+description: One test session / Один сценарий тестирования
+title: "[TP01] "
+body:
+  - type: markdown
+    attributes:
+      value: "Only share public-safe data. Удалите личные данные, пути и секреты. Не публикуйте сведения об уязвимостях."
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area / Направление
+      options:
+        - Interface / Интерфейс
+        - Visual programming / Визуальное программирование
+        - CS Classic
+        - CS Indent
+        - SceneMap
+        - WorldMap
+        - First game / Первая игра
+        - Export / Экспорт
+        - Performance / Производительность
+        - Stability / Стабильность
+        - Translation / Перевод
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Version, OS, CPU architecture, locale / Версия, ОС, архитектура, язык
+      placeholder: 0.16.0-rc.4.1 · Windows x64 · pt-BR · Portable
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Task and steps / Задача и шаги
+      description: Example project, edit, export profile / Пример проекта, изменение, режим экспорта
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Expected and actual result / Ожидание и результат
+      description: Include frequency, exact words, time or blockers / Укажите частоту, точный текст, время или затруднения
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Optional details / Подробности
+      description: Cold or warm start, project size, frame times, recovery, suggested wording / Запуск, размер проекта, время кадра, восстановление, исправление перевода
