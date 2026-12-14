@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and feedback / Вопросы и обсуждение
+    url: https://github.com/RivalZigZack/cinnabar-releases/discussions
+    about: Ask about using Cinnabar or share feedback that does not need an issue. / Задайте вопрос о работе в Cinnabar или поделитесь отзывом.
